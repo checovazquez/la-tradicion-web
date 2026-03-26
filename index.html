@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Tradicion | Tortilleria en Metepec</title>
+  <meta
+    name="description"
+    content="La Tradicion en Metepec, Edomex. Tortillas de maiz, masa, totopos y tostadas."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-bg site-bg-top"></div>
+  <div class="site-bg site-bg-bottom"></div>
+
+  <header class="hero">
+    <nav class="nav container">
+      <div class="brand">
+        <div class="brand-mark">
+          <span></span>
+          <span></span>
+        </div>
+        <div>
+          <p class="brand-top">Metepec, Edomex</p>
+          <h1>La Tradicion</h1>
+        </div>
+      </div>
+
+      <a class="btn btn-outline" href="#contacto">Pedir ahora</a>
+    </nav>
+
+    <div class="container hero-grid">
+      <section class="hero-copy">
+        <div class="chip">Sabor casero de cada dia</div>
+        <h2>Tortillas de maiz y antojitos con identidad local</h2>
+        <p>
+          En La Tradicion preparamos productos de maiz para tu casa, tu comida
+          o tu negocio. Estamos en Metepec y vendemos solo lo esencial:
+          tortillas de maiz, masa, totopos y tostadas.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">Ver productos</a>
+          <a class="btn btn-soft" href="#ubicacion">Como llegar</a>
+        </div>
+
+        <div class="hero-badges">
+          <div class="badge-card">
+            <strong>Hecho con maiz</strong>
+            <span>Producto fresco y de consumo diario</span>
+          </div>
+          <div class="badge-card">
+            <strong>Ideal para hogar y negocio</strong>
+            <span>Compra practica para tu mesa o tu venta</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-visual">
+        <div class="diamond diamond-1"></div>
+        <div class="diamond diamond-2"></div>
+        <div class="visual-card">
+          <img src="assets/hero-maiz.svg" alt="Ilustracion de maiz y tortillas" />
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Nuestra esencia</p>
+            <h3>Sencilla, moderna y muy de barrio</h3>
+          </div>
+          <p class="section-copy">
+            Un espacio visual limpio, con tonos verdes y amarillos inspirados en
+            marcas de maiz tradicionales, pero con un look actual.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <div class="shape-tri"></div>
+            <h4>Calidad diaria</h4>
+            <p>Productos listos para acompanar desayunos, comidas y cenas.</p>
+          </article>
+          <article class="info-card">
+            <div class="shape-rhombus"></div>
+            <h4>Ubicacion local</h4>
+            <p>Atendemos en Metepec, Edomex, con enfoque cercano y practico.</p>
+          </article>
+          <article class="info-card">
+            <div class="shape-tri tri-right"></div>
+            <h4>Solo lo que si rota</h4>
+            <p>Tortillas, masa, totopos y tostadas. Sin complicaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Productos</p>
+            <h3>Lo que vendemos en La Tradicion</h3>
+          </div>
+          <div class="carousel-controls">
+            <button class="control" id="prevBtn" aria-label="Anterior">‹</button>
+            <button class="control" id="nextBtn" aria-label="Siguiente">›</button>
+          </div>
+        </div>
+
+        <div class="carousel-wrap">
+          <div class="carousel-track" id="carouselTrack">
+            <article class="product-card">
+              <div class="product-image">
+                <img src="assets/tortillas.svg" alt="Tortillas de maiz" />
+              </div>
+              <div class="product-content">
+                <span class="product-tag">La estrella</span>
+                <h4>Tortillas de maiz</h4>
+                <p>Suaves, practicas y listas para todos los dias.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image">
+                <img src="assets/masa.svg" alt="Masa de maiz" />
+              </div>
+              <div class="product-content">
+                <span class="product-tag">Fresca</span>
+                <h4>Masa</h4>
+                <p>Ideal para preparaciones caseras y recetas tradicionales.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image">
+                <img src="assets/totopos.svg" alt="Totopos de maiz" />
+              </div>
+              <div class="product-content">
+                <span class="product-tag">Botana</span>
+                <h4>Totopos</h4>
+                <p>Crujientes y con sabor que acompana salsas y antojos.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image">
+                <img src="assets/tostadas.svg" alt="Tostadas de maiz" />
+              </div>
+              <div class="product-content">
+                <span class="product-tag">Listas para servir</span>
+                <h4>Tostadas</h4>
+                <p>Perfectas para comidas rapidas, caseras y rendidoras.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container location-grid" id="ubicacion">
+        <div class="location-copy">
+          <p class="eyebrow">Donde estamos</p>
+          <h3>Metepec, Estado de Mexico</h3>
+          <p>
+            Puedes usar esta pagina como base y luego cambiar direccion, telefono,
+            horarios o agregar WhatsApp.
+          </p>
+
+          <ul class="contact-list" id="contacto">
+            <li><strong>Nombre:</strong> La Tradicion</li>
+            <li><strong>Ciudad:</strong> Metepec, Edomex</li>
+            <li><strong>Productos:</strong> Tortillas de maiz, masa, totopos y tostadas</li>
+            <li><strong>Horario:</strong> Personalizable</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-soft" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">Ubicacion</a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-pattern"></div>
+          <div class="map-content">
+            <span class="mini-chip">Pagina demo editable</span>
+            <h4>Lista para personalizar</h4>
+            <p>
+              Cambia textos, precios, fotos, direccion, telefono y links en pocos minutos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>La Tradicion · Metepec, Edomex</p>
+      <p>Sitio base estilo moderno para tortilleria</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "404816b6-28b5-4f48-a839-69e1d6c44db2", // The ID of this integration.
+    region: "us-south", // The region your integration is hosted in.
+    serviceInstanceID: "297e6b0e-cdac-429c-b38c-4f06a6d2360d", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+</html>
